@@ -319,7 +319,7 @@ Enterprise-AI-Automation-Hub/
 └── .github/workflows/ci.yml
 ```
 
-## 🇫🇷 Learning guide (French)
+
 
 Un tutoriel complet pour débutants (problème métier, API, FastAPI, SQLite, classification, LLM,
 workflows, approbations, intégrations Microsoft, analytics, sécurité, extensions, débogage, questions
